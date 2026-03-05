@@ -1,0 +1,366 @@
+{
+  "zambia": {
+    "nshima": {
+      "cal": 360,
+      "carbs": 80,
+      "protein": 7,
+      "fat": 1,
+      "sodium": 5,
+      "fiber": 2
+    },
+    "kapenta": {
+      "cal": 200,
+      "carbs": 0,
+      "protein": 50,
+      "fat": 4,
+      "sodium": 320,
+      "fiber": 0
+    },
+    "beans": {
+      "cal": 230,
+      "carbs": 40,
+      "protein": 15,
+      "fat": 1,
+      "sodium": 10,
+      "fiber": 10
+    },
+    "rape_leaves": {
+      "cal": 35,
+      "carbs": 6,
+      "protein": 3,
+      "fat": 0.5,
+      "sodium": 30,
+      "fiber": 4
+    },
+    "sweet_potato": {
+      "cal": 170,
+      "carbs": 40,
+      "protein": 2,
+      "fat": 0.1,
+      "sodium": 15,
+      "fiber": 4
+    },
+    "cassava": {
+      "cal": 330,
+      "carbs": 78,
+      "protein": 3,
+      "fat": 0.3,
+      "sodium": 14,
+      "fiber": 4
+    },
+    "groundnuts": {
+      "cal": 560,
+      "carbs": 16,
+      "protein": 26,
+      "fat": 48,
+      "sodium": 5,
+      "fiber": 8
+    },
+    "sorghum_porridge": {
+      "cal": 280,
+      "carbs": 62,
+      "protein": 9,
+      "fat": 3,
+      "sodium": 5,
+      "fiber": 6
+    },
+    "pumpkin_leaves": {
+      "cal": 25,
+      "carbs": 4,
+      "protein": 3,
+      "fat": 0.4,
+      "sodium": 10,
+      "fiber": 3
+    },
+    "caterpillars": {
+      "cal": 370,
+      "carbs": 5,
+      "protein": 53,
+      "fat": 15,
+      "sodium": 60,
+      "fiber": 0
+    },
+    "fanta": {
+      "cal": 145,
+      "carbs": 39,
+      "protein": 0,
+      "fat": 0,
+      "sodium": 15,
+      "fiber": 0,
+      "sugar": 39
+    },
+    "baobab_juice": {
+      "cal": 45,
+      "carbs": 10,
+      "protein": 1,
+      "fat": 0.1,
+      "sodium": 5,
+      "fiber": 6,
+      "sugar": 8
+    }
+  },
+  "kenya": {
+    "ugali": {
+      "cal": 350,
+      "carbs": 78,
+      "protein": 6,
+      "fat": 1,
+      "sodium": 5,
+      "fiber": 2
+    },
+    "sukuma_wiki": {
+      "cal": 40,
+      "carbs": 7,
+      "protein": 3,
+      "fat": 0.6,
+      "sodium": 35,
+      "fiber": 5
+    },
+    "tilapia": {
+      "cal": 180,
+      "carbs": 0,
+      "protein": 37,
+      "fat": 3,
+      "sodium": 80,
+      "fiber": 0
+    },
+    "githeri": {
+      "cal": 260,
+      "carbs": 44,
+      "protein": 14,
+      "fat": 2,
+      "sodium": 20,
+      "fiber": 12
+    },
+    "mandazi": {
+      "cal": 310,
+      "carbs": 55,
+      "protein": 7,
+      "fat": 8,
+      "sodium": 240,
+      "fiber": 1
+    },
+    "matoke": {
+      "cal": 200,
+      "carbs": 47,
+      "protein": 2,
+      "fat": 0.4,
+      "sodium": 7,
+      "fiber": 3
+    },
+    "nyama_choma": {
+      "cal": 300,
+      "carbs": 0,
+      "protein": 42,
+      "fat": 14,
+      "sodium": 90,
+      "fiber": 0
+    },
+    "chapati": {
+      "cal": 280,
+      "carbs": 47,
+      "protein": 7,
+      "fat": 8,
+      "sodium": 210,
+      "fiber": 2
+    },
+    "arrow_roots": {
+      "cal": 180,
+      "carbs": 43,
+      "protein": 2,
+      "fat": 0.1,
+      "sodium": 20,
+      "fiber": 4
+    },
+    "mursik": {
+      "cal": 80,
+      "carbs": 6,
+      "protein": 5,
+      "fat": 3,
+      "sodium": 40,
+      "fiber": 0
+    },
+    "samosa": {
+      "cal": 260,
+      "carbs": 28,
+      "protein": 8,
+      "fat": 13,
+      "sodium": 350,
+      "fiber": 2
+    },
+    "mahindi_boiled": {
+      "cal": 190,
+      "carbs": 41,
+      "protein": 5,
+      "fat": 2,
+      "sodium": 10,
+      "fiber": 4
+    }
+  },
+  "nigeria": {
+    "jollof_rice": {
+      "cal": 380,
+      "carbs": 76,
+      "protein": 8,
+      "fat": 6,
+      "sodium": 600,
+      "fiber": 2
+    },
+    "egusi_soup": {
+      "cal": 450,
+      "carbs": 10,
+      "protein": 22,
+      "fat": 38,
+      "sodium": 500,
+      "fiber": 4
+    },
+    "pounded_yam": {
+      "cal": 400,
+      "carbs": 90,
+      "protein": 4,
+      "fat": 1,
+      "sodium": 10,
+      "fiber": 4
+    },
+    "akara": {
+      "cal": 250,
+      "carbs": 28,
+      "protein": 14,
+      "fat": 10,
+      "sodium": 200,
+      "fiber": 5
+    },
+    "suya": {
+      "cal": 320,
+      "carbs": 4,
+      "protein": 38,
+      "fat": 16,
+      "sodium": 450,
+      "fiber": 1
+    },
+    "ogbono_soup": {
+      "cal": 390,
+      "carbs": 8,
+      "protein": 18,
+      "fat": 34,
+      "sodium": 520,
+      "fiber": 3
+    }
+  },
+  "ethiopia": {
+    "injera": {
+      "cal": 130,
+      "carbs": 25,
+      "protein": 4,
+      "fat": 0.8,
+      "sodium": 170,
+      "fiber": 3
+    },
+    "doro_wat": {
+      "cal": 320,
+      "carbs": 8,
+      "protein": 34,
+      "fat": 18,
+      "sodium": 580,
+      "fiber": 2
+    },
+    "misir_wat": {
+      "cal": 200,
+      "carbs": 30,
+      "protein": 12,
+      "fat": 4,
+      "sodium": 320,
+      "fiber": 8
+    },
+    "tibs": {
+      "cal": 290,
+      "carbs": 5,
+      "protein": 32,
+      "fat": 16,
+      "sodium": 420,
+      "fiber": 1
+    }
+  },
+  "usa": {
+    "burger": {
+      "cal": 540,
+      "carbs": 45,
+      "protein": 28,
+      "fat": 28,
+      "sodium": 870,
+      "fiber": 2
+    },
+    "pizza_slice": {
+      "cal": 285,
+      "carbs": 36,
+      "protein": 12,
+      "fat": 10,
+      "sodium": 640,
+      "fiber": 2
+    },
+    "chicken_breast": {
+      "cal": 165,
+      "carbs": 0,
+      "protein": 31,
+      "fat": 4,
+      "sodium": 80,
+      "fiber": 0
+    },
+    "brown_rice": {
+      "cal": 220,
+      "carbs": 46,
+      "protein": 5,
+      "fat": 2,
+      "sodium": 10,
+      "fiber": 4
+    },
+    "salad": {
+      "cal": 120,
+      "carbs": 14,
+      "protein": 4,
+      "fat": 6,
+      "sodium": 200,
+      "fiber": 5
+    },
+    "oatmeal": {
+      "cal": 150,
+      "carbs": 27,
+      "protein": 5,
+      "fat": 3,
+      "sodium": 105,
+      "fiber": 4
+    },
+    "apple": {
+      "cal": 95,
+      "carbs": 25,
+      "protein": 0.5,
+      "fat": 0.3,
+      "sodium": 2,
+      "fiber": 4
+    },
+    "banana": {
+      "cal": 105,
+      "carbs": 27,
+      "protein": 1,
+      "fat": 0.4,
+      "sodium": 1,
+      "fiber": 3
+    },
+    "greek_yogurt": {
+      "cal": 100,
+      "carbs": 6,
+      "protein": 17,
+      "fat": 0.7,
+      "sodium": 65,
+      "fiber": 0
+    },
+    "black_beans": {
+      "cal": 230,
+      "carbs": 41,
+      "protein": 15,
+      "fat": 1,
+      "sodium": 400,
+      "fiber": 15
+    }
+  }
+}

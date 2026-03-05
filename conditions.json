@@ -1,0 +1,79 @@
+{
+  "_comment": "Per-meal thresholds based on ADA/WHO/NKF clinical guidelines. Values are single-meal limits (approx 1/3 of daily targets).",
+  "diabetes": {
+    "carbs": 60,
+    "sugar": 15,
+    "cal": 600,
+    "_notes": "ADA 2024: 45-60g carbs/meal for most adults with T2D. Prioritize low GI."
+  },
+  "hypertension": {
+    "sodium": 600,
+    "fat": 25,
+    "cal": 700,
+    "_notes": "WHO: <2000mg/day sodium → <667mg/meal. DASH diet principles."
+  },
+  "ckd": {
+    "protein": 20,
+    "sodium": 500,
+    "potassium": 600,
+    "phosphorus": 400,
+    "cal": 700,
+    "_notes": "NKF: CKD stages 3-5 restrict protein 0.6-0.8g/kg/day. Potassium & phosphorus key."
+  },
+  "diabetes_hypertension": {
+    "carbs": 55,
+    "sugar": 10,
+    "sodium": 550,
+    "fat": 22,
+    "cal": 580,
+    "_notes": "Combined ADA + WHO targets. Stricter on both dimensions."
+  },
+  "heart_disease": {
+    "fat": 20,
+    "sodium": 500,
+    "cholesterol": 100,
+    "cal": 650,
+    "_notes": "AHA 2024: Saturated fat <7% daily cal, sodium <1500mg/day for high risk."
+  },
+  "healthy": {
+    "cal": 800,
+    "sodium": 800,
+    "fat": 35,
+    "carbs": 100,
+    "sugar": 25,
+    "_notes": "WHO general healthy adult guidelines per meal. Generous limits."
+  },
+  "_scoring_rules": {
+    "green": "All nutrients below threshold",
+    "yellow": "1-2 nutrients exceed threshold OR total cal 600-800",
+    "red": "3+ nutrients exceed threshold OR any critical nutrient >2x threshold OR cal >800"
+  },
+  "_swaps_library": {
+    "high_carb": [
+      "Replace white nshima with sorghum/finger millet nshima (lower GI)",
+      "Swap half ugali with sukuma wiki or beans",
+      "Use cassava leaves instead of plain cassava"
+    ],
+    "high_sodium": [
+      "Rinse canned beans before cooking",
+      "Use herbs like dania (cilantro) instead of salt",
+      "Choose fresh tilapia over salted kapenta",
+      "Boil meats without seasoning cubes"
+    ],
+    "high_sugar": [
+      "Swap Fanta/soda for water with lemon",
+      "Try baobab juice (fiber slows sugar absorption)",
+      "Substitute ripe banana for candy/sweets"
+    ],
+    "high_fat": [
+      "Grill nyama choma instead of frying",
+      "Use less oil when frying sukuma wiki",
+      "Remove skin from chicken before eating"
+    ],
+    "high_protein_ckd": [
+      "Reduce protein portion to palm-size",
+      "Choose plant proteins (beans) over animal proteins",
+      "Eat smaller portions of kapenta/fish"
+    ]
+  }
+}
